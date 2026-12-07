@@ -362,6 +362,20 @@
       font-weight: 700;
     }
 
+    /* 價數升降對齊小標籤 */
+    .val-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: top;
+      line-height: 1.25;
+    }
+    .val-stack .sub-e {
+      font-size: 0.68rem;
+      color: var(--text-sub);
+      font-weight: 700;
+    }
+
     /* 內嵌 SVG 容器 */
     .diagram-slot {
       width: 100%;
@@ -886,10 +900,10 @@
             板書上說「<b>通常</b>」H＝+1、O＝-2，但考題最愛考例外！記得<b>氟（F）永遠是 -1</b>、<b>IA/IIA 族永遠優先</b>：
           </p>
           <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.6; margin-top:auto;">
-            • <b>過氧化物</b>（H<sub>2</sub>O<sub>2</sub>、Na<sub>2</sub>O<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1</b>（不是 -2！）<br>
+            • <b>過氧化物</b>（H<sub>2</sub>O<sub>2</sub>、Na<sub>2</sub>O<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1</b> <span style="white-space:nowrap;">（不是 -2！）</span><br>
             • <b>超氧化物</b>（KO<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1/2</b><br>
             • <b>氟化氧</b>（OF<sub>2</sub>）：因 F ＝ -1 ⇒ O ＝ <b style="color:var(--chalk-pink);">+2</b><br>
-            • <b>金屬氫化物</b>（NaH、CaH<sub>2</sub>）：H ＝ <b style="color:var(--chalk-cyan);">-1</b>（不是 +1！）
+            • <b>金屬氫化物</b>（NaH、CaH<sub>2</sub>）：H ＝ <b style="color:var(--chalk-cyan);">-1</b> <span style="white-space:nowrap;">（不是 +1！）</span>
           </div>
         </div>
 
@@ -918,10 +932,18 @@
             氧化還原必遵守「<b>電子守恆</b>」：氧化數上升總數 ＝ 氧化數下降總數。以板書常考反應 1 為例：
           </p>
           <div class="reaction-box" style="padding:6px; font-size:0.73rem; line-height:1.58; margin-top:auto;">
-            • Mn（+7 → +2）：每 1 個 Mn <b>降 5 價</b>（得 5e<sup>-</sup>）<br>
-            • Fe（+2 → +3）：每 1 個 Fe <b>升 1 價</b>（失 1e<sup>-</sup>）<br>
-            • 取最小公倍數 5 ⇒ 係數比 <b>MnO<sub>4</sub><sup>-</sup> : Fe<sup>2+</sup> ＝ 1 : 5</b><br>
-            <span style="color:var(--chalk-yellow); font-weight:800;">⇒ MnO<sub>4</sub><sup>-</sup> ＋ 5Fe<sup>2+</sup> ＋ 8H<sup>+</sup> → Mn<sup>2+</sup> ＋ 5Fe<sup>3+</sup> ＋ 4H<sub>2</sub>O</span>
+            <div style="margin-bottom:4px;">
+              • Mn（+7 → +2）：每 1 個 Mn <span class="val-stack"><b style="color:var(--chalk-pink);">降 5 價</b><span class="sub-e">（得 5e<sup>-</sup>）</span></span>
+            </div>
+            <div style="margin-bottom:5px;">
+              • Fe（+2 → +3）：每 1 個 Fe <span class="val-stack"><b style="color:var(--chalk-orange);">升 1 價</b><span class="sub-e">（失 1e<sup>-</sup>）</span></span>
+            </div>
+            <div style="white-space:nowrap; font-size:clamp(0.56rem, 2.5vw, 0.73rem); margin-bottom:3px;">
+              • 取最小公倍數 5 ⇒ 係數比 <b>MnO<sub>4</sub><sup>-</sup> : Fe<sup>2+</sup> ＝ 1 : 5</b>
+            </div>
+            <div style="white-space:nowrap; font-size:clamp(0.54rem, 2.4vw, 0.72rem); color:var(--chalk-yellow); font-weight:800;">
+              ⇒ MnO<sub>4</sub><sup>-</sup> ＋ 5Fe<sup>2+</sup> ＋ 8H<sup>+</sup> → Mn<sup>2+</sup> ＋ 5Fe<sup>3+</sup> ＋ 4H<sub>2</sub>O
+            </div>
           </div>
         </div>
 
@@ -933,11 +955,45 @@
           <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
             有些反應中，<b>同一種物質既當氧化劑又當還原劑</b>，稱為「自身氧化還原（歧化反應）」：
           </p>
-          <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.58; margin-top:auto;">
-            • <b>雙氧水分解</b>：2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O ＋ O<sub>2</sub><br>
-            &nbsp;&nbsp;O 由 <b>-1 價</b>同時變為 <b>-2 價</b>（還原）與 <b>0 價</b>（氧化）<br>
-            • <b>氯氣溶於水</b>：Cl<sub>2</sub> ＋ H<sub>2</sub>O ⇄ HCl ＋ HClO<br>
-            &nbsp;&nbsp;Cl 由 <b>0 價</b>同時變為 <b>-1 價</b>（還原）與 <b>+1 價</b>（氧化）
+          <div class="diagram-slot" style="padding:5px; margin-top:auto;">
+            <svg viewBox="0 0 330 132" role="img" aria-label="雙氧水分解與氯氣溶於水的自身氧化還原示意圖">
+              <defs>
+                <marker id="arr-d-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-pink)" />
+                </marker>
+                <marker id="arr-d-ox" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-orange)" />
+                </marker>
+              </defs>
+
+              <!-- 1. 雙氧水分解 -->
+              <text x="8" y="16" class="svg-text-sub" style="fill:var(--chalk-cyan); font-weight:800;">① 雙氧水分解：</text>
+              <text x="118" y="16" class="svg-chem" style="font-size:11.5px;">2H₂O₂ → 2H₂O ＋ O₂</text>
+
+              <rect x="14" y="25" width="64" height="22" rx="5" fill="rgba(253, 224, 71, 0.14)" stroke="var(--chalk-yellow)" stroke-width="1.1" />
+              <text x="46" y="40" text-anchor="middle" class="svg-text" style="fill:var(--chalk-yellow); font-size:10.5px;">O（-1 價）</text>
+
+              <path d="M 80 32 L 122 25" fill="none" stroke="var(--chalk-pink)" stroke-width="1.5" marker-end="url(#arr-d-red)" />
+              <text x="128" y="28" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">H₂O 中 -2 價（還原）</text>
+
+              <path d="M 80 41 L 122 48" fill="none" stroke="var(--chalk-orange)" stroke-width="1.5" marker-end="url(#arr-d-ox)" />
+              <text x="128" y="51" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">O₂ 中 0 價（氧化）</text>
+
+              <line x1="8" y1="62" x2="322" y2="62" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+              <!-- 2. 氯氣溶於水 -->
+              <text x="8" y="79" class="svg-text-sub" style="fill:var(--chalk-cyan); font-weight:800;">② 氯氣溶於水：</text>
+              <text x="118" y="79" class="svg-chem" style="font-size:11.5px;">Cl₂ ＋ H₂O ⇄ HCl ＋ HClO</text>
+
+              <rect x="14" y="88" width="64" height="22" rx="5" fill="rgba(253, 224, 71, 0.14)" stroke="var(--chalk-yellow)" stroke-width="1.1" />
+              <text x="46" y="103" text-anchor="middle" class="svg-text" style="fill:var(--chalk-yellow); font-size:10.5px;">Cl（0 價）</text>
+
+              <path d="M 80 95 L 122 88" fill="none" stroke="var(--chalk-pink)" stroke-width="1.5" marker-end="url(#arr-d-red)" />
+              <text x="128" y="91" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">HCl 中 -1 價（還原）</text>
+
+              <path d="M 80 104 L 122 111" fill="none" stroke="var(--chalk-orange)" stroke-width="1.5" marker-end="url(#arr-d-ox)" />
+              <text x="128" y="114" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">HClO 中 +1 價（氧化）</text>
+            </svg>
           </div>
         </div>
 
