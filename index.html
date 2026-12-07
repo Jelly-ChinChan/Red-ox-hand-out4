@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【展氏新解】不同等級的氧化還原反應與氧化數判定</title>
+  <meta name="description" content="高三化學選修：國中到高三氧化還原演進、氧化數必備常識、MnO4- 與 Fe2+、I2 與 NaHSO3 常考反應價數拆解與隨堂測驗。">
+  <meta property="og:title" content="【展氏新解】不同等級的氧化還原反應與氧化數判定">
+  <meta property="og:description" content="① 國中到高三演進 · ② 氧化數必備常識 · ③ 常考反應1（MnO4-） · ④ 常考反應2（I2 + NaHSO3）">
+  <style>
+    :root {
+      --bg-board: #142c1f;
+      --board-frame: #3d2314;
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.16);
+      --text-main: #f1f5f9;
+      --text-sub: #cbd5e1;
+      --chalk-yellow: #fde047;
+      --chalk-cyan: #67e8f9;
+      --chalk-orange: #fdba74;
+      --chalk-green: #86efac;
+      --chalk-red: #f87171;
+      --chalk-pink: #f472b6;
+      --chalk-purple: #c084fc;
+      --highlight-bg: rgba(253, 224, 71, 0.18);
+      --section-box-bg: rgba(0, 0, 0, 0.22);
+      --reaction-bg: rgba(0, 0, 0, 0.35);
+      --diagram-bg: rgba(8, 22, 15, 0.72);
+      --table-th-bg: rgba(255, 255, 255, 0.1);
+      --box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+
+      --ext-card-bg: #131a2e;
+      --ext-card-border: #3b4261;
+      --ext-title: #c084fc;
+      --ext-badge-bg: rgba(192, 132, 252, 0.18);
+      --ext-badge-border: #a855f7;
+      --ext-inner-box: rgba(0, 0, 0, 0.3);
+    }
+
+    body.theme-paper {
+      --bg-board: #ffffff;
+      --board-frame: #94a3b8;
+      --card-bg: #f8fafc;
+      --card-border: #cbd5e1;
+      --text-main: #0f172a;
+      --text-sub: #334155;
+      --chalk-yellow: #92400e;
+      --chalk-cyan: #0284c7;
+      --chalk-orange: #c2410c;
+      --chalk-green: #15803d;
+      --chalk-red: #b91c1c;
+      --chalk-pink: #be185d;
+      --chalk-purple: #7e22ce;
+      --highlight-bg: #fef3c7;
+      --section-box-bg: #f1f5f9;
+      --reaction-bg: #e2e8f0;
+      --diagram-bg: #f1f5f9;
+      --table-th-bg: #e2e8f0;
+      --box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+
+      --ext-card-bg: #f5f3ff;
+      --ext-card-border: #c7d2fe;
+      --ext-title: #4338ca;
+      --ext-badge-bg: #ede9fe;
+      --ext-badge-border: #6366f1;
+      --ext-inner-box: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; overflow-x: hidden; }
+
+    body {
+      background-color: #08100c;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--text-main);
+      padding: 8px;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-wrap: pretty;
+    }
+
+    body.theme-paper { background-color: #e2e8f0; }
+
+    .toolbar {
+      width: 100%;
+      max-width: 1680px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding: 10px 16px;
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(8px);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    body.theme-paper .toolbar {
+      background: #ffffff;
+      border-color: #cbd5e1;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .toolbar-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .brand-tag {
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #ffffff;
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    .toolbar-title { font-weight: 700; font-size: 0.88rem; }
+
+    .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    @media (max-width: 720px) {
+      .toolbar { flex-direction: column; align-items: stretch; }
+      .btn-group { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    }
+
+    .btn {
+      padding: 7px 14px;
+      font-size: 0.86rem;
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      color: var(--text-main);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn:hover { filter: brightness(1.15); transform: translateY(-1px); }
+    .btn-primary { background: #2563eb !important; color: #ffffff !important; border-color: #3b82f6 !important; }
+
+    .board-container {
+      width: 100%;
+      max-width: 1680px;
+      background-color: var(--bg-board);
+      border: 8px solid var(--board-frame);
+      border-radius: 14px;
+      box-shadow: var(--box-shadow);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 600px) { .board-container { border-width: 5px; padding: 8px; } }
+
+    .board-header {
+      text-align: center;
+      border-bottom: 2px dashed var(--card-border);
+      padding-bottom: 10px;
+    }
+
+    .main-title-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .board-header h1 {
+      font-size: clamp(1.2rem, 3.2vw, 1.6rem);
+      letter-spacing: 1.5px;
+      color: var(--chalk-yellow);
+      font-weight: 900;
+    }
+
+    .badge-pill {
+      font-size: 0.78rem;
+      background: var(--highlight-bg);
+      color: var(--chalk-cyan);
+      padding: 3px 8px;
+      border-radius: 20px;
+      border: 1px solid var(--chalk-cyan);
+      font-weight: 700;
+    }
+
+    /* 4 欄大黑板架構 */
+    .board-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 1280px) { .board-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 680px) { .board-grid { grid-template-columns: 1fr; } }
+
+    .col-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .col-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--chalk-yellow);
+      border-bottom: 2px solid var(--chalk-cyan);
+      padding-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .section-box {
+      background: var(--section-box-bg);
+      border-left: 3px solid var(--chalk-yellow);
+      padding: 8px;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      line-height: 1.55;
+    }
+
+    .sub-head {
+      font-weight: 900;
+      color: #e2e8f0;
+      margin-bottom: 4px;
+      font-size: 0.83rem;
+      letter-spacing: 0.3px;
+    }
+    body.theme-paper .sub-head { color: #1e293b; }
+
+    .reaction-box {
+      background: var(--reaction-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Noto Sans TC", monospace;
+      font-size: 0.77rem;
+      line-height: 1.58;
+      letter-spacing: -0.2px;
+    }
+
+    .chem-eq-hero {
+      font-weight: 900;
+      color: var(--chalk-green);
+      font-size: 0.8rem;
+      text-align: center;
+      padding: 5px 4px;
+      margin: 4px 0;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 6px;
+      border: 1px dashed var(--card-border);
+      letter-spacing: -0.2px;
+    }
+
+    body.theme-paper .chem-eq-hero {
+      background: rgba(15, 23, 42, 0.04);
+    }
+
+    .tag-ox {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: rgba(253, 186, 116, 0.2);
+      color: var(--chalk-orange);
+      border: 1px solid var(--chalk-orange);
+      font-weight: 800;
+      font-size: 0.72rem;
+    }
+
+    .tag-red {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: rgba(244, 114, 182, 0.2);
+      color: var(--chalk-pink);
+      border: 1px solid var(--chalk-pink);
+      font-weight: 800;
+      font-size: 0.72rem;
+    }
+
+    .gold-glow {
+      background: rgba(253, 224, 71, 0.25) !important;
+      color: var(--chalk-yellow) !important;
+      font-weight: 900 !important;
+      text-shadow: 0 0 8px rgba(253, 224, 71, 0.8), 0 0 15px rgba(253, 224, 71, 0.5);
+      border: 1.5px solid var(--chalk-yellow) !important;
+      box-shadow: 0 0 10px rgba(253, 224, 71, 0.4);
+      animation: goldPulse 2s infinite alternate;
+    }
+
+    @keyframes goldPulse {
+      0% { box-shadow: 0 0 5px rgba(253, 224, 71, 0.4); }
+      100% { box-shadow: 0 0 14px rgba(253, 224, 71, 0.8); }
+    }
+
+    .note-pill {
+      display: block;
+      text-align: center;
+      padding: 5px 7px;
+      border-radius: 4px;
+      background: var(--highlight-bg);
+      color: var(--chalk-yellow);
+      font-size: 0.74rem;
+      line-height: 1.48;
+      font-weight: 700;
+      margin-top: auto;
+    }
+
+    /* 分數式原子價數拆解排版 */
+    .ox-sum-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 3px;
+      margin: 4px 0;
+      font-size: 0.76rem;
+    }
+    .ox-frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.15;
+      padding: 0 2px;
+      vertical-align: middle;
+    }
+    .ox-frac .num {
+      border-bottom: 1.5px solid var(--text-sub);
+      padding: 0 3px 1px 3px;
+      font-weight: 800;
+    }
+    .ox-frac .den {
+      padding-top: 1px;
+      font-size: 0.7rem;
+      color: var(--text-sub);
+      font-weight: 700;
+    }
+
+    /* 內嵌 SVG 容器 */
+    .diagram-slot {
+      width: 100%;
+      background-color: var(--diagram-bg);
+      border-radius: 8px;
+      padding: 6px;
+      border: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .diagram-slot svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .svg-axis { stroke: var(--text-sub); stroke-width: 1.8; fill: none; }
+    .svg-text { fill: var(--text-main); font-size: 12px; font-weight: 700; font-family: "Noto Sans TC", sans-serif; }
+    .svg-text-sub { fill: var(--text-sub); font-size: 10px; font-weight: 600; font-family: "Noto Sans TC", sans-serif; }
+    .svg-chem { fill: var(--text-main); font-size: 13.5px; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans TC", monospace; }
+
+    .diagram-caption {
+      font-size: 0.71rem;
+      color: var(--text-sub);
+      margin-top: 4px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* 延伸思維專區響應式排版（2x2 格） */
+    .ext-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .ext-grid { grid-template-columns: 1fr; }
+    }
+
+    /* 挖空模式樣式 */
+    .cloze { transition: background-color 0.2s ease, color 0.2s ease; cursor: default; }
+    body.cloze-mode .cloze {
+      background: #475569 !important;
+      color: transparent !important;
+      border-radius: 4px;
+      padding: 0 5px;
+      margin: 0 1px;
+      cursor: pointer !important;
+      user-select: none;
+      border: 1px dashed var(--chalk-yellow) !important;
+      display: inline-block;
+      vertical-align: baseline;
+      min-width: 1.5em;
+    }
+    body.cloze-mode.theme-paper .cloze { background: #cbd5e1 !important; border: 1px dashed #475569 !important; }
+    body.cloze-mode .cloze.revealed {
+      background: var(--highlight-bg) !important;
+      color: inherit !important;
+      border: 1.5px solid var(--chalk-green) !important;
+      cursor: pointer !important;
+    }
+
+    /* 測驗 Modal */
+    .quiz-modal {
+      position: fixed; inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(6px);
+      z-index: 9999;
+      display: none;
+      overflow-y: auto;
+      padding: 16px 8px;
+    }
+    .quiz-modal.active { display: flex; justify-content: center; align-items: flex-start; }
+    .quiz-card-container {
+      background: #0f172a; border: 2px solid #334155; border-radius: 12px;
+      width: 100%; max-width: 860px; color: #f8fafc; padding: 16px; margin: auto;
+      display: flex; flex-direction: column; gap: 14px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    }
+    body.theme-paper .quiz-card-container { background: #ffffff; color: #0f172a; border-color: #cbd5e1; }
+    .quiz-header {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 2px solid #475569; padding-bottom: 10px; gap: 8px; flex-wrap: wrap;
+    }
+    .quiz-stats-bar {
+      display: flex; justify-content: space-between;
+      background: rgba(255, 255, 255, 0.06); padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; align-items: center;
+      flex-wrap: wrap; gap: 8px;
+    }
+    body.theme-paper .quiz-stats-bar { background: #f1f5f9; }
+    .question-block {
+      background: rgba(255, 255, 255, 0.03); border: 1px solid #334155; border-radius: 8px;
+      padding: 12px; display: flex; flex-direction: column; gap: 8px;
+    }
+    body.theme-paper .question-block { background: #f8fafc; border-color: #e2e8f0; }
+    .q-badge { font-size: 0.72rem; padding: 2px 6px; border-radius: 4px; background: #3b82f6; color: #fff; width: fit-content; }
+    .option-list { display: flex; flex-direction: column; gap: 6px; }
+    .opt-btn {
+      text-align: left; padding: 8px 12px; border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid #475569; color: inherit; cursor: pointer; font-size: 0.85rem;
+      transition: all 0.15s;
+    }
+    body.theme-paper .opt-btn { background: #ffffff; border-color: #cbd5e1; }
+    .opt-btn.correct { background: #14532d !important; border-color: #22c55e !important; color: #86efac !important; font-weight: bold; }
+    body.theme-paper .opt-btn.correct { background: #dcfce7 !important; border-color: #22c55e !important; color: #15803d !important; }
+    .opt-btn.wrong { background: #7f1d1d !important; border-color: #ef4444 !important; color: #fca5a5 !important; font-weight: bold; }
+    body.theme-paper .opt-btn.wrong { background: #fee2e2 !important; border-color: #ef4444 !important; color: #b91c1c !important; }
+    .expl-box {
+      margin-top: 4px; padding: 8px; background: rgba(0, 0, 0, 0.3);
+      border-left: 3px solid #f59e0b; border-radius: 4px; font-size: 0.82rem; display: none; line-height: 1.5;
+    }
+    body.theme-paper .expl-box { background: #f1f5f9; }
+    .expl-box.show { display: block; }
+
+    .footer {
+      text-align: center; padding: 14px 0 6px 0; border-top: 1px dashed var(--card-border);
+      font-size: 0.8rem; color: var(--text-sub); display: flex; flex-direction: column; gap: 4px; align-items: center;
+    }
+    .footer-copyright { font-weight: 800; color: var(--chalk-yellow); letter-spacing: 1px; }
+
+    @media print {
+      .toolbar, .quiz-modal { display: none !important; }
+      body { background: #ffffff !important; padding: 0 !important; }
+      .board-container { border: none !important; box-shadow: none !important; max-width: 100% !important; }
+      @page { size: A4 landscape; margin: 4mm; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 控制工具列 -->
+  <div class="toolbar">
+    <div class="toolbar-title-wrap">
+      <span class="brand-tag">展氏新解</span>
+      <span class="toolbar-title">不同等級的氧化還原反應與氧化數判定</span>
+    </div>
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="openQuiz()">📝 進入隨堂測驗</button>
+      <button class="btn" onclick="toggleTheme()">🎨 切換黑板/紙本模式</button>
+      <button class="btn" onclick="toggleCloze()">✏️ 課堂挖空複習</button>
+      <button class="btn" onclick="window.print()">🖨️ 列印 A4 講義</button>
+    </div>
+  </div>
+
+  <div class="board-container">
+
+    <!-- 頂部黑板標題 -->
+    <div class="board-header">
+      <div class="main-title-wrap">
+        <span class="brand-tag" style="font-size:0.95rem; padding:3px 8px;">展氏新解</span>
+        <h1>不同等級的氧化還原反應與氧化數判定</h1>
+        <span class="badge-pill">① 國中到高三演進 · ② 氧化數必備常識 · ③ 常考反應 1（MnO₄⁻） · ④ 常考反應 2（I₂ ＋ NaHSO₃）</span>
+      </div>
+    </div>
+
+    <!-- 四大核心欄位（完整對應板書結構 + 內嵌 SVG） -->
+    <div class="board-grid">
+
+      <!-- 欄位一：不同等級的氧化還原反應 -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>一、不同等級的氧化還原</span>
+          <span style="font-size:0.72rem; opacity:0.85;">國中 → 高一 → 高三</span>
+        </div>
+
+        <!-- 內嵌 SVG 1：國中／高一／高三三階段反應箭頭圖 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 330 236" role="img" aria-label="國中氧轉移、高一電子轉移、高三價數升降三階段氧化還原反應圖解">
+            <defs>
+              <marker id="arr-org" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-orange)" />
+              </marker>
+              <marker id="arr-pnk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-pink)" />
+              </marker>
+              <marker id="arr-cyn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-cyan)" />
+              </marker>
+              <marker id="arr-grn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-green)" />
+              </marker>
+            </defs>
+
+            <!-- 1. 國中階段：氧轉移 -->
+            <rect x="6" y="6" width="38" height="20" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1" />
+            <text x="25" y="20" text-anchor="middle" class="svg-text" style="fill:var(--chalk-yellow); font-size:10.5px;">國中</text>
+
+            <!-- 氧轉移弧線箭頭（CuO -> Zn） -->
+            <path d="M 134 15 Q 104 2 76 15" fill="none" stroke="var(--chalk-green)" stroke-width="1.4" marker-end="url(#arr-grn)" />
+            <text x="105" y="10" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9.5px;">氧轉移</text>
+
+            <text x="72" y="31" text-anchor="middle" class="svg-chem">Zn</text>
+            <text x="98" y="31" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="132" y="31" text-anchor="middle" class="svg-chem">CuO</text>
+            <text x="172" y="31" text-anchor="middle" class="svg-chem">→</text>
+            <text x="208" y="31" text-anchor="middle" class="svg-chem">Cu</text>
+            <text x="236" y="31" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="276" y="31" text-anchor="middle" class="svg-chem">ZnO</text>
+
+            <!-- CuO -> Cu 還原 -->
+            <path d="M 132 36 L 132 50 L 208 50 L 208 38" fill="none" stroke="var(--chalk-pink)" stroke-width="1.5" marker-end="url(#arr-pnk)" />
+            <text x="170" y="47" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">還原（失氧）</text>
+
+            <!-- Zn -> ZnO 氧化 -->
+            <path d="M 72 36 L 72 64 L 276 64 L 276 38" fill="none" stroke="var(--chalk-orange)" stroke-width="1.5" marker-end="url(#arr-org)" />
+            <text x="174" y="61" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">氧化（得氧）</text>
+
+            <line x1="8" y1="74" x2="322" y2="74" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 2. 高一階段：電子轉移 -->
+            <rect x="6" y="84" width="38" height="20" rx="4" fill="rgba(103, 232, 249, 0.16)" stroke="var(--chalk-cyan)" stroke-width="1" />
+            <text x="25" y="98" text-anchor="middle" class="svg-text" style="fill:var(--chalk-cyan); font-size:10.5px;">高一</text>
+
+            <text x="72" y="100" text-anchor="middle" class="svg-chem">Zn</text>
+            <text x="98" y="100" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="132" y="100" text-anchor="middle" class="svg-chem">Cu²⁺</text>
+            <text x="172" y="100" text-anchor="middle" class="svg-chem">→</text>
+            <text x="208" y="100" text-anchor="middle" class="svg-chem">Cu</text>
+            <text x="236" y="100" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="276" y="100" text-anchor="middle" class="svg-chem">Zn²⁺</text>
+
+            <!-- 電子多 -> 電子少 -->
+            <text x="64" y="113" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-cyan); font-size:8.8px;">電子多</text>
+            <text x="132" y="113" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-cyan); font-size:8.8px;">電子少</text>
+            <path d="M 80 110 Q 100 119 114 111" fill="none" stroke="var(--chalk-cyan)" stroke-width="1.3" marker-end="url(#arr-cyn)" />
+
+            <!-- Cu2+ -> Cu 還原 -->
+            <path d="M 136 117 L 136 128 L 208 128 L 208 107" fill="none" stroke="var(--chalk-pink)" stroke-width="1.5" marker-end="url(#arr-pnk)" />
+            <text x="172" y="125" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">還原（得電子）</text>
+
+            <!-- Zn -> Zn2+ 氧化 -->
+            <path d="M 72 117 L 72 143 L 276 143 L 276 107" fill="none" stroke="var(--chalk-orange)" stroke-width="1.5" marker-end="url(#arr-org)" />
+            <text x="174" y="140" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">氧化（失去電子）</text>
+
+            <line x1="8" y1="153" x2="322" y2="153" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 3. 高三階段：價數（氧化數）升降 -->
+            <rect x="6" y="163" width="38" height="20" rx="4" fill="rgba(192, 132, 252, 0.16)" stroke="var(--chalk-purple)" stroke-width="1" />
+            <text x="25" y="177" text-anchor="middle" class="svg-text" style="fill:var(--chalk-purple); font-size:10.5px;">高三</text>
+
+            <text x="72" y="179" text-anchor="middle" class="svg-chem">Sn⁴⁺</text>
+            <text x="102" y="179" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="134" y="179" text-anchor="middle" class="svg-chem">Fe²⁺</text>
+            <text x="172" y="179" text-anchor="middle" class="svg-chem">→</text>
+            <text x="208" y="179" text-anchor="middle" class="svg-chem">Fe³⁺</text>
+            <text x="240" y="179" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="278" y="179" text-anchor="middle" class="svg-chem">Sn²⁺</text>
+
+            <!-- 電子少 <- 電子多 -->
+            <text x="64" y="192" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-cyan); font-size:8.8px;">電子少</text>
+            <text x="134" y="192" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-cyan); font-size:8.8px;">電子多</text>
+            <path d="M 116 190 Q 98 198 82 190" fill="none" stroke="var(--chalk-cyan)" stroke-width="1.3" marker-end="url(#arr-cyn)" />
+
+            <!-- Fe2+ -> Fe3+ 氧化 -->
+            <path d="M 138 196 L 138 208 L 208 208 L 208 186" fill="none" stroke="var(--chalk-orange)" stroke-width="1.5" marker-end="url(#arr-org)" />
+            <text x="173" y="205" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">氧化（價數↑）</text>
+
+            <!-- Sn4+ -> Sn2+ 還原 -->
+            <path d="M 72 196 L 72 224 L 278 224 L 278 186" fill="none" stroke="var(--chalk-pink)" stroke-width="1.5" marker-end="url(#arr-pnk)" />
+            <text x="175" y="221" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">還原（價數下降）</text>
+          </svg>
+          <div class="diagram-caption">圖 1：由「氧轉移 → 電子轉移 → 價數升降」的觀念升級</div>
+        </div>
+
+        <div class="section-box" style="border-left-color: var(--chalk-green);">
+          <div class="sub-head" style="color:var(--chalk-green);">高三核心定義（必背！）</div>
+          <div style="font-size:0.78rem; line-height:1.6;">
+            • <span class="tag-red">還原反應</span>：使被還原的物質 <span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">價數下降</span>（得到電子）。<br>
+            • <span class="tag-ox">氧化反應</span>：使被氧化的物質 <span class="cloze" style="color:var(--chalk-orange); font-weight:bold;">價數上升</span>（失去電子）。
+          </div>
+        </div>
+
+        <div class="note-pill">
+          📌 展哥口訣：高中判別氧化還原，直接盯住「氧化數（價數）升降」最準！
+        </div>
+      </div>
+
+      <!-- 欄位二：氧化數升降與必備常識 -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>二、氧化數規則與常識</span>
+          <span style="font-size:0.72rem; opacity:0.85;">計算基本功</span>
+        </div>
+
+        <!-- 內嵌 SVG 2：氧化數升降判別圖 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 320 116" role="img" aria-label="氧化數上升為氧化、氧化數下降為還原之示意圖">
+            <defs>
+              <marker id="arr-up" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-orange)" />
+              </marker>
+              <marker id="arr-dn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-pink)" />
+              </marker>
+            </defs>
+
+            <!-- 左側：氧化數上升 -->
+            <rect x="10" y="12" width="142" height="92" rx="8" fill="rgba(253, 186, 116, 0.1)" stroke="var(--chalk-orange)" stroke-width="1.4" />
+            <text x="64" y="42" text-anchor="middle" class="svg-text" style="fill:var(--chalk-orange); font-size:13px;">氧化數</text>
+            <line x1="94" y1="54" x2="112" y2="24" stroke="var(--chalk-orange)" stroke-width="2.5" marker-end="url(#arr-up)" />
+            <text x="81" y="72" text-anchor="middle" class="svg-text" style="fill:var(--chalk-yellow); font-size:13.5px;">氧化反應</text>
+            <text x="81" y="92" text-anchor="middle" class="svg-text-sub" style="fill:var(--text-sub);">（失去電子 e⁻）</text>
+
+            <!-- 右側：氧化數下降 -->
+            <rect x="168" y="12" width="142" height="92" rx="8" fill="rgba(244, 114, 182, 0.1)" stroke="var(--chalk-pink)" stroke-width="1.4" />
+            <text x="222" y="42" text-anchor="middle" class="svg-text" style="fill:var(--chalk-pink); font-size:13px;">氧化數</text>
+            <line x1="252" y1="24" x2="270" y2="54" stroke="var(--chalk-pink)" stroke-width="2.5" marker-end="url(#arr-dn)" />
+            <text x="239" y="72" text-anchor="middle" class="svg-text" style="fill:var(--chalk-cyan); font-size:13.5px;">還原反應</text>
+            <text x="239" y="92" text-anchor="middle" class="svg-text-sub" style="fill:var(--text-sub);">（得到電子 e⁻）</text>
+          </svg>
+          <div class="diagram-caption">圖 2：板書右側心法 — 氧化數 ↑ 氧化、氧化數 ↓ 還原</div>
+        </div>
+
+        <div class="section-box" style="border-left-color: var(--chalk-cyan);">
+          <div class="sub-head" style="color:var(--chalk-cyan);">1. 必備價數常識（化合物或離子根中）</div>
+          <div style="font-size:0.77rem; line-height:1.62;">
+            • 通常 <b>H ＝ <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">+1</span> 價</b><br>
+            • 通常 <b>O ＝ <span class="gold-glow" style="padding:0 5px; border-radius:4px;"><span class="cloze">-2</span></span> 價</b>（最常用！）<br>
+            • <b>IA 族</b>（Li、Na、K…）＝ <span class="cloze" style="color:var(--chalk-green); font-weight:bold;">+1</span><br>
+            • <b>IIA 族</b>（Mg、Ca、Ba…）＝ <span class="cloze" style="color:var(--chalk-green); font-weight:bold;">+2</span><br>
+            • <b>鹵素</b>（F、Cl、Br、I）通常 ＝ <span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">-1</span>
+          </div>
+        </div>
+
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-yellow); font-size:0.75rem; line-height:1.6;">
+          <div class="sub-head" style="color:var(--chalk-yellow);">2. 四大總價數守則</div>
+          • <b>元素分子</b>（如 I<sub>2</sub>、O<sub>2</sub>）：總價數 ＝ <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">0 價</span><br>
+          • <b>單原子離子</b>（如 I<sup>-</sup>、Fe<sup>2+</sup>）：價數 ＝ <b>本身電荷</b><br>
+          • <b>中性化合物</b>（如 NaHSO<sub>3</sub>）：總價數 ＝ <b>0 價</b><br>
+          • <b>離子根</b>（如 MnO<sub>4</sub><sup>-</sup>、SO<sub>4</sub><sup>2-</sup>）：總價數 ＝ <b>根所帶電荷</b>
+        </div>
+
+        <div class="note-pill">
+          💡 展哥提醒：總價數永遠等於「各原子價數總和」，列一元一次方程式就秒殺！
+        </div>
+      </div>
+
+      <!-- 欄位三：常考的氧化還原反應 1（MnO4- + Fe2+） -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>三、常考反應 1（MnO<sub>4</sub><sup>-</sup>）</span>
+          <span style="font-size:0.72rem; opacity:0.85;">離子根拆解</span>
+        </div>
+
+        <!-- 內嵌 SVG 3：MnO4- + Fe2+ 反應價數箭頭圖 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 320 118" role="img" aria-label="過錳酸根與亞鐵離子反應的氧化數變化箭頭圖">
+            <defs>
+              <marker id="arr-r1-ox" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-orange)" />
+              </marker>
+              <marker id="arr-r1-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-pink)" />
+              </marker>
+            </defs>
+
+            <!-- 頂部價數標記 -->
+            <text x="36" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">+7</text>
+            <text x="115" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">+2</text>
+            <text x="198" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">+3</text>
+            <text x="274" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">+2</text>
+
+            <!-- 反應式本體 -->
+            <text x="48" y="42" text-anchor="middle" class="svg-chem">MnO₄⁻</text>
+            <text x="84" y="42" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="115" y="42" text-anchor="middle" class="svg-chem">Fe²⁺</text>
+            <text x="156" y="42" text-anchor="middle" class="svg-chem">→</text>
+            <text x="198" y="42" text-anchor="middle" class="svg-chem">Fe³⁺</text>
+            <text x="235" y="42" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="274" y="42" text-anchor="middle" class="svg-chem">Mn²⁺</text>
+
+            <!-- 內圈：Fe2+ -> Fe3+ 氧化 -->
+            <path d="M 115 50 L 115 74 L 198 74 L 198 52" fill="none" stroke="var(--chalk-orange)" stroke-width="1.7" marker-end="url(#arr-r1-ox)" />
+            <text x="156" y="69" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">氧化（+2 → +3）</text>
+
+            <!-- 外圈：MnO4- -> Mn2+ 還原 -->
+            <path d="M 38 50 L 38 102 L 274 102 L 274 52" fill="none" stroke="var(--chalk-pink)" stroke-width="1.7" marker-end="url(#arr-r1-red)" />
+            <text x="156" y="97" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">還原（+7 → +2，降 5 價）</text>
+          </svg>
+          <div class="diagram-caption">圖 3：MnO<sub>4</sub><sup>-</sup> ＋ Fe<sup>2+</sup> 氧化還原箭頭標示</div>
+        </div>
+
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-pink);">
+          <div class="sub-head" style="color:var(--chalk-pink);">求 MnO<sub>4</sub><sup>-</sup> 物質中的 Mn 價數？</div>
+          <div style="font-size:0.76rem; line-height:1.65;">
+            MnO<sub>4</sub><sup>-</sup> 總價數 ＝ <b style="color:var(--chalk-yellow);">-1</b> ＝ 原子價數總和<br>
+            &nbsp;&nbsp;＝ Mn ＋ O ＋ O ＋ O ＋ O<br>
+            &nbsp;&nbsp;＝ (<span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">+7</span>) ＋ (-2) ＋ (-2) ＋ (-2) ＋ (-2)<br>
+            &nbsp;&nbsp;⇒ <b>Mn 價數 ＝ <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">+7</span></b>
+          </div>
+        </div>
+
+        <div class="section-box" style="border-left-color: var(--chalk-orange);">
+          <div class="sub-head" style="color:var(--chalk-orange);">反應判讀結果</div>
+          <div style="font-size:0.77rem; line-height:1.58;">
+            • <b>Mn</b>：+7 → +2（價數下降）⇒ <span class="tag-red">還原</span><br>
+            • <b>Fe</b>：+2 → +3（價數上升）⇒ <span class="tag-ox">氧化</span><br>
+            • 實戰現象：紫紅色 MnO<sub>4</sub><sup>-</sup> 褪色變成幾乎無色 Mn<sup>2+</sup>。
+          </div>
+        </div>
+
+        <div class="note-pill">
+          🎯 展哥重點：MnO<sub>4</sub><sup>-</sup> 中的 Mn 是經典 <span class="cloze">+7 價</span>，在酸性中常降為 +2 價！
+        </div>
+      </div>
+
+      <!-- 欄位四：常考的氧化還原反應 2（I2 + NaHSO3） -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>四、常考反應 2（I<sub>2</sub> ＋ NaHSO<sub>3</sub>）</span>
+          <span style="font-size:0.72rem; opacity:0.85;">化合物與元素</span>
+        </div>
+
+        <!-- 內嵌 SVG 4：I2 + NaHSO3 反應價數箭頭圖 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 320 118" role="img" aria-label="碘分子與亞硫酸氫鈉反應的氧化數變化箭頭圖">
+            <defs>
+              <marker id="arr-r2-ox" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-orange)" />
+              </marker>
+              <marker id="arr-r2-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-pink)" />
+              </marker>
+            </defs>
+
+            <!-- 頂部價數標記 -->
+            <text x="34" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">0</text>
+            <text x="118" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">+1 +1 +4 -2</text>
+            <text x="210" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">+6</text>
+            <text x="282" y="20" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">-1</text>
+
+            <!-- 反應式本體 -->
+            <text x="34" y="42" text-anchor="middle" class="svg-chem">I₂</text>
+            <text x="64" y="42" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="118" y="42" text-anchor="middle" class="svg-chem">NaHSO₃</text>
+            <text x="172" y="42" text-anchor="middle" class="svg-chem">→</text>
+            <text x="216" y="42" text-anchor="middle" class="svg-chem">SO₄²⁻</text>
+            <text x="255" y="42" text-anchor="middle" class="svg-chem">＋</text>
+            <text x="282" y="42" text-anchor="middle" class="svg-chem">I⁻</text>
+
+            <!-- 內圈：NaHSO3 -> SO4 2- 氧化 -->
+            <path d="M 124 50 L 124 74 L 210 74 L 210 52" fill="none" stroke="var(--chalk-orange)" stroke-width="1.7" marker-end="url(#arr-r2-ox)" />
+            <text x="167" y="69" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">氧化（S: +4 → +6）</text>
+
+            <!-- 外圈：I2 -> I- 還原 -->
+            <path d="M 34 50 L 34 102 L 282 102 L 282 52" fill="none" stroke="var(--chalk-pink)" stroke-width="1.7" marker-end="url(#arr-r2-red)" />
+            <text x="158" y="97" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-weight:800;">還原（I: 0 → -1）</text>
+          </svg>
+          <div class="diagram-caption">圖 4：I<sub>2</sub> ＋ NaHSO<sub>3</sub> 氧化還原箭頭標示</div>
+        </div>
+
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-cyan); padding:7px;">
+          <div class="sub-head" style="color:var(--chalk-cyan);">逐項拆解原子價數總和</div>
+
+          <!-- SO4 2- -->
+          <div style="font-size:0.74rem; margin-bottom:2px;"><b>① SO<sub>4</sub><sup>2-</sup> 根</b>（總價數 ＝ <b>-2</b>）：</div>
+          <div class="ox-sum-row">
+            <span>-2 ＝</span>
+            <span class="ox-frac"><span class="num" style="color:var(--chalk-orange);"><span class="cloze">+6</span></span><span class="den">S</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+          </div>
+
+          <!-- NaHSO3 -->
+          <div style="font-size:0.74rem; margin:5px 0 2px 0;"><b>② NaHSO<sub>3</sub> 化合物</b>（總價數 ＝ <b>0</b>）：</div>
+          <div class="ox-sum-row">
+            <span>0 ＝</span>
+            <span class="ox-frac"><span class="num">+1</span><span class="den">Na</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">+1</span><span class="den">H</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num" style="color:var(--chalk-pink);"><span class="cloze">+4</span></span><span class="den">S</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+            <span>＋</span>
+            <span class="ox-frac"><span class="num">-2</span><span class="den">O</span></span>
+          </div>
+
+          <!-- I2 與 I- -->
+          <div style="font-size:0.74rem; margin-top:5px; padding-top:4px; border-top:1px dashed var(--card-border); line-height:1.55;">
+            <b>③ I<sub>2</sub> 元素分子</b>：總價數 ＝ <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">0</span> ⇒ I 原子價數 ＝ <b>0</b><br>
+            <b>④ I<sup>-</sup> 離子</b>：帶電原子價數即本身電荷 ＝ <span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">-1</span>（氧化數）
+          </div>
+        </div>
+
+        <div class="note-pill">
+          ⚠️ 展哥必考：SO<sub>3</sub><sup>2-</sup> / HSO<sub>3</sub><sup>-</sup>（S 為 +4）遇氧化劑常被氧化成 SO<sub>4</sub><sup>2-</sup>（S 為 +6）！
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 延伸思維專區 -->
+    <div class="extension-container" style="background: var(--ext-card-bg); border: 2px solid var(--ext-card-border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-bottom: 2px solid var(--ext-badge-border); padding-bottom: 8px;">
+        <div style="font-size: 1.05rem; font-weight: 900; color: var(--ext-title); display: flex; align-items: center; gap: 8px;">
+          <span>🧠 【展氏新解】延伸思維：氧化數例外陷阱、氧化劑／還原劑、電子守恆配平與歧化反應</span>
+        </div>
+        <span style="font-size: 0.78rem; background: var(--ext-badge-bg); border: 1px solid var(--ext-badge-border); color: var(--ext-title); padding: 2px 8px; border-radius: 20px; font-weight: 800;">展哥陷阱 · 劑與反應 · 係數配平 · 自身氧化還原</span>
+      </div>
+
+      <div class="ext-grid">
+
+        <!-- 區塊 A -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-pink); font-size:0.88rem;">
+            📌 A. 展哥陷阱：H ＝ +1、O ＝ -2 的四大必考例外！
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            板書上說「<b>通常</b>」H＝+1、O＝-2，但考題最愛考例外！記得<b>氟（F）永遠是 -1</b>、<b>IA/IIA 族永遠優先</b>：
+          </p>
+          <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.6; margin-top:auto;">
+            • <b>過氧化物</b>（H<sub>2</sub>O<sub>2</sub>、Na<sub>2</sub>O<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1</b>（不是 -2！）<br>
+            • <b>超氧化物</b>（KO<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1/2</b><br>
+            • <b>氟化氧</b>（OF<sub>2</sub>）：因 F ＝ -1 ⇒ O ＝ <b style="color:var(--chalk-pink);">+2</b><br>
+            • <b>金屬氫化物</b>（NaH、CaH<sub>2</sub>）：H ＝ <b style="color:var(--chalk-cyan);">-1</b>（不是 +1！）
+          </div>
+        </div>
+
+        <!-- 區塊 B -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-cyan); font-size:0.88rem;">
+            📌 B. 別再搞混「被氧化」跟「氧化劑」！
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            「劑」是指<b>讓別人發生什麼作用</b>，所以「自己發生的反應」與「扮演的劑」永遠相反：
+          </p>
+          <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.6; margin-top:auto;">
+            • <b style="color:var(--chalk-orange);">氧化數上升</b> ⇒ 失去電子 ⇒ 自身被氧化 ⇒ 扮演 <b style="color:var(--chalk-green);">還原劑</b><br>
+            &nbsp;&nbsp;（例：Fe<sup>2+</sup>、NaHSO<sub>3</sub> 皆為還原劑）<br>
+            • <b style="color:var(--chalk-pink);">氧化數下降</b> ⇒ 得到電子 ⇒ 自身被還原 ⇒ 扮演 <b style="color:var(--chalk-yellow);">氧化劑</b><br>
+            &nbsp;&nbsp;（例：MnO<sub>4</sub><sup>-</sup>、I<sub>2</sub> 皆為氧化劑）
+          </div>
+        </div>
+
+        <!-- 區塊 C -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-orange); font-size:0.88rem;">
+            📌 C. 進階應用：如何用氧化數秒殺反應式配平？
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            氧化還原必遵守「<b>電子守恆</b>」：氧化數上升總數 ＝ 氧化數下降總數。以板書常考反應 1 為例：
+          </p>
+          <div class="reaction-box" style="padding:6px; font-size:0.73rem; line-height:1.58; margin-top:auto;">
+            • Mn（+7 → +2）：每 1 個 Mn <b>降 5 價</b>（得 5e<sup>-</sup>）<br>
+            • Fe（+2 → +3）：每 1 個 Fe <b>升 1 價</b>（失 1e<sup>-</sup>）<br>
+            • 取最小公倍數 5 ⇒ 係數比 <b>MnO<sub>4</sub><sup>-</sup> : Fe<sup>2+</sup> ＝ 1 : 5</b><br>
+            <span style="color:var(--chalk-yellow); font-weight:800;">⇒ MnO<sub>4</sub><sup>-</sup> ＋ 5Fe<sup>2+</sup> ＋ 8H<sup>+</sup> → Mn<sup>2+</sup> ＋ 5Fe<sup>3+</sup> ＋ 4H<sub>2</sub>O</span>
+          </div>
+        </div>
+
+        <!-- 區塊 D -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-yellow); font-size:0.88rem;">
+            📌 D. 特殊題型：同種元素同時升降（自身氧化還原）
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            有些反應中，<b>同一種物質既當氧化劑又當還原劑</b>，稱為「自身氧化還原（歧化反應）」：
+          </p>
+          <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.58; margin-top:auto;">
+            • <b>雙氧水分解</b>：2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O ＋ O<sub>2</sub><br>
+            &nbsp;&nbsp;O 由 <b>-1 價</b>同時變為 <b>-2 價</b>（還原）與 <b>0 價</b>（氧化）<br>
+            • <b>氯氣溶於水</b>：Cl<sub>2</sub> ＋ H<sub>2</sub>O ⇄ HCl ＋ HClO<br>
+            &nbsp;&nbsp;Cl 由 <b>0 價</b>同時變為 <b>-1 價</b>（還原）與 <b>+1 價</b>（氧化）
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 展哥講解：三步驟 SOP -->
+      <div style="background: var(--ext-inner-box); border: 1.5px solid var(--chalk-yellow); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+        <div style="font-weight:900; color:var(--chalk-yellow); font-size:0.9rem;">
+          💡 展哥講解：考場遇到陌生反應，如何用「三步驟 SOP」判斷氧化還原？
+        </div>
+        <div class="reaction-box" style="padding:7px 8px; font-size:0.76rem; line-height:1.65;">
+          <b>Step 1（標常識）</b>：先把有出現的 <b>元素單質標 0</b>，化合物中的 <b>H 標 +1、O 標 -2、IA 標 +1、IIA 標 +2</b>。<br>
+          <b>Step 2（算主角）</b>：利用「<b>原子價數總和 ＝ 物質總價數（0 或電荷）</b>」，算出變價主角（如 Mn、S、Cr、N、Cl）的氧化數。<br>
+          <b>Step 3（看升降）</b>：對照箭頭前後：<span class="cloze" style="color:var(--chalk-orange); font-weight:bold;">價數上升為氧化（還原劑）</span>、<span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">價數下降為還原（氧化劑）</span>；若所有元素價數皆不變，則<b>不是氧化還原反應</b>（例如酸鹼中和、沉澱反應）。
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 頁尾版權 -->
+    <div class="footer">
+      <div>展氏新解 · 不同等級的氧化還原反應與氧化數判定</div>
+      <div class="footer-copyright">© 展氏新解 版權所有</div>
+      <div style="font-size:0.78rem; opacity:0.85; margin-top:4px;">
+        👀 累計點閱：<span id="pageViews" style="color:var(--chalk-yellow); font-weight:bold;">1</span> 次
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 隨堂測驗 Modal -->
+  <div id="quizModal" class="quiz-modal">
+    <div class="quiz-card-container">
+      <div class="quiz-header">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="brand-tag">展氏新解</span>
+          <h2 style="font-size:1.15rem; font-weight:900;">氧化還原等級與氧化數判定即時檢測</h2>
+        </div>
+        <button class="btn" style="background:#dc2626; color:#fff; border:none;" onclick="closeQuiz()">✕ 關閉返回講義</button>
+      </div>
+
+      <div class="quiz-stats-bar">
+        <span>已作答：<b id="answeredCount">0</b> / <span id="totalCount">5</span> 題</span>
+        <span>答對率：<b id="accuracyRate" style="color:var(--chalk-yellow);">0%</b></span>
+        <button class="btn" style="padding:2px 8px; font-size:0.75rem;" onclick="resetQuiz()">🔄 全部重置</button>
+      </div>
+
+      <div id="quizList" style="display:flex; flex-direction:column; gap:12px;"></div>
+    </div>
+  </div>
+
+  <script>
+    // 累計點閱：從 1 開始，每次載入／重新整理遞增並存入 localStorage
+    (function initPageViews() {
+      const STORAGE_KEY = 'zhan_redox_levels_oxnum_views_v1';
+      const el = document.getElementById('pageViews');
+      if (!el) return;
+      let count = 1;
+      try {
+        const prev = parseInt(localStorage.getItem(STORAGE_KEY), 10);
+        count = Number.isFinite(prev) && prev >= 1 ? prev + 1 : 1;
+        localStorage.setItem(STORAGE_KEY, String(count));
+      } catch (err) {
+        count = 1;
+      }
+      el.textContent = String(count);
+    })();
+
+    const QUESTION_BANK = [
+      {
+        id: 1,
+        level: "高三核心定義",
+        question: "在反應 Sn⁴⁺ ＋ 2Fe²⁺ → 2Fe³⁺ ＋ Sn²⁺ 中，下列敘述何者正確？",
+        options: [
+          "A. Sn⁴⁺ 的價數下降，發生氧化反應",
+          "B. Sn⁴⁺ 得到電子，發生還原反應",
+          "C. Fe²⁺ 得到電子，價數上升為 Fe³⁺",
+          "D. 此反應沒有氧原子參與，因此不是氧化還原反應",
+          "E. Fe²⁺ 在反應中扮演氧化劑"
+        ],
+        answer: 1,
+        explanation: "【展氏新解解析】：<br>• Sn⁴⁺ → Sn²⁺ 價數由 +4 降為 +2（得到電子），發生<b>還原反應</b>，Sn⁴⁺ 為氧化劑。<br>• Fe²⁺ → Fe³⁺ 價數由 +2 升為 +3（失去電子），發生氧化反應，Fe²⁺ 為還原劑。故選 B。"
+      },
+      {
+        id: 2,
+        level: "常考反應 1：MnO₄⁻",
+        question: "在過錳酸根離子（MnO₄⁻）中，錳（Mn）原子的氧化數（價數）應為多少？",
+        options: [
+          "A. +2",
+          "B. +4",
+          "C. +6",
+          "D. +7",
+          "E. +8"
+        ],
+        answer: 3,
+        explanation: "【展氏新解解析】：<br>• MnO₄⁻ 離子根總價數為 -1，O 通常為 -2 價。<br>• 列式：Mn ＋ 4 × (-2) ＝ -1 ⇒ Mn － 8 ＝ -1 ⇒ <b>Mn ＝ +7</b>。故選 D。"
+      },
+      {
+        id: 3,
+        level: "常考反應 2：NaHSO₃",
+        question: "在反應 I₂ ＋ NaHSO₃ → SO₄²⁻ ＋ I⁻ ＋ … 中，亞硫酸氫鈉（NaHSO₃）裡硫（S）的氧化數變化為何？",
+        options: [
+          "A. 由 +4 升為 +6，發生氧化反應",
+          "B. 由 +6 降為 +4，發生還原反應",
+          "C. 由 +2 升為 +6，發生氧化反應",
+          "D. 由 +4 降為 -2，發生還原反應",
+          "E. 硫的氧化數維持 +4 不變"
+        ],
+        answer: 0,
+        explanation: "【展氏新解解析】：<br>• NaHSO₃ 中：(+1) ＋ (+1) ＋ S ＋ 3(-2) ＝ 0 ⇒ <b>S ＝ +4</b>。<br>• SO₄²⁻ 中：S ＋ 4(-2) ＝ -2 ⇒ <b>S ＝ +6</b>。<br>• 硫由 +4 升為 +6（氧化數上升），發生<b>氧化反應</b>。故選 A。"
+      },
+      {
+        id: 4,
+        level: "元素與離子價數",
+        question: "關於元素分子 I₂ 與碘離子 I⁻ 中的碘原子氧化數，下列配對何者正確？",
+        options: [
+          "A. I₂ 為 -1；I⁻ 為 -1",
+          "B. I₂ 為 +1；I⁻ 為 -1",
+          "C. I₂ 為 0；I⁻ 為 -1",
+          "D. I₂ 為 -2；I⁻ 為 -1",
+          "E. I₂ 為 0；I⁻ 為 0"
+        ],
+        answer: 2,
+        explanation: "【展氏新解解析】：<br>• I₂ 為元素分子，元素總價數 ＝ 0 ⇒ I 原子價數為 <b>0</b>。<br>• I⁻ 為單原子離子，價數即本身所帶電荷 ＝ <b>-1</b>。故選 C。"
+      },
+      {
+        id: 5,
+        level: "延伸觀念：氧化數例外陷阱",
+        question: "下列各物質中，畫線元素的氧化數哪一個「不是」-2 或 +1 的常見價數（屬於例外情況）？",
+        options: [
+          "A. H₂O 中的 O",
+          "B. NaHSO₃ 中的 H",
+          "C. MnO₄⁻ 中的 O",
+          "D. H₂O₂ 中的 O",
+          "E. SO₄²⁻ 中的 O"
+        ],
+        answer: 3,
+        explanation: "【展氏新解解析】：<br>• H₂O₂ 為過氧化物，其中 H ＝ +1，故 2(+1) ＋ 2(O) ＝ 0 ⇒ <b>O ＝ -1 價</b>（屬於常見的例外考題）。其餘選項皆符合 H ＝ +1、O ＝ -2。故選 D。"
+      }
+    ];
+
+    const userAnswers = {};
+
+    function renderQuiz() {
+      const container = document.getElementById('quizList');
+      container.innerHTML = '';
+      document.getElementById('totalCount').innerText = QUESTION_BANK.length;
+
+      QUESTION_BANK.forEach((q, idx) => {
+        const qCard = document.createElement('div');
+        qCard.className = 'question-block';
+
+        let optsHtml = q.options.map((opt, optIdx) => `
+          <button class="opt-btn" id="btn_${q.id}_${optIdx}" onclick="selectAnswer(${q.id}, ${optIdx}, ${q.answer})">
+            ${opt}
+          </button>
+        `).join('');
+
+        qCard.innerHTML = `
+          <div>
+            <span class="q-badge">${q.level}</span>
+            <div style="font-weight: 800; font-size: 0.92rem; line-height: 1.5; margin-top: 4px;">第 ${idx + 1} 題：${q.question}</div>
+          </div>
+          <div class="option-list">${optsHtml}</div>
+          <div class="expl-box" id="expl_${q.id}">${q.explanation}</div>
+        `;
+        container.appendChild(qCard);
+      });
+      updateStats();
+    }
+
+    function selectAnswer(qid, selectedIdx, correctIdx) {
+      if (userAnswers[qid] !== undefined) return;
+      userAnswers[qid] = selectedIdx;
+      const q = QUESTION_BANK.find(item => item.id === qid);
+
+      q.options.forEach((_, optIdx) => {
+        const btn = document.getElementById(`btn_${qid}_${optIdx}`);
+        btn.disabled = true;
+        if (optIdx === correctIdx) {
+          btn.classList.add('correct');
+          btn.innerHTML += ' ✓ (正確)';
+        }
+      });
+
+      if (selectedIdx !== correctIdx) {
+        const wrongBtn = document.getElementById(`btn_${qid}_${selectedIdx}`);
+        wrongBtn.classList.add('wrong');
+        wrongBtn.innerHTML += ' ✕ (您的選擇)';
+      }
+
+      document.getElementById(`expl_${qid}`).classList.add('show');
+      updateStats();
+    }
+
+    function updateStats() {
+      const answeredKeys = Object.keys(userAnswers);
+      const answeredCount = answeredKeys.length;
+      document.getElementById('answeredCount').innerText = answeredCount;
+
+      let correctCount = 0;
+      answeredKeys.forEach(qid => {
+        const q = QUESTION_BANK.find(item => item.id == qid);
+        if (userAnswers[qid] === q.answer) {
+          correctCount++;
+        }
+      });
+
+      const accuracy = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+      document.getElementById('accuracyRate').innerText = accuracy + '%';
+    }
+
+    function resetQuiz() {
+      Object.keys(userAnswers).forEach(key => delete userAnswers[key]);
+      renderQuiz();
+    }
+
+    function openQuiz() {
+      document.getElementById('quizModal').classList.add('active');
+      renderQuiz();
+    }
+
+    function closeQuiz() {
+      document.getElementById('quizModal').classList.remove('active');
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle('theme-paper');
+    }
+
+    function toggleCloze() {
+      document.body.classList.toggle('cloze-mode');
+      document.querySelectorAll('.cloze').forEach(el => el.classList.remove('revealed'));
+    }
+
+    document.addEventListener('click', function(e) {
+      if (!document.body.classList.contains('cloze-mode')) return;
+      const clozeTarget = e.target.closest('.cloze');
+      if (clozeTarget) {
+        e.stopPropagation();
+        clozeTarget.classList.toggle('revealed');
+      }
+    });
+
+    renderQuiz();
+  </script>
+</body>
+</html>
