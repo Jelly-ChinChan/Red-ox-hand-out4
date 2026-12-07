@@ -376,6 +376,14 @@
       font-weight: 700;
     }
 
+    /* 單行自動縮小排版（手機不換行） */
+    .nowrap-fit-line {
+      white-space: nowrap;
+      font-size: clamp(0.58rem, 2.5vw, 0.74rem);
+      line-height: 1.68;
+      letter-spacing: -0.3px;
+    }
+
     /* 內嵌 SVG 容器 */
     .diagram-slot {
       width: 100%;
@@ -899,11 +907,11 @@
           <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
             板書上說「<b>通常</b>」H＝+1、O＝-2，但考題最愛考例外！記得<b>氟（F）永遠是 -1</b>、<b>IA/IIA 族永遠優先</b>：
           </p>
-          <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.6; margin-top:auto;">
-            • <b>過氧化物</b>（H<sub>2</sub>O<sub>2</sub>、Na<sub>2</sub>O<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1</b> <span style="white-space:nowrap;">（不是 -2！）</span><br>
-            • <b>超氧化物</b>（KO<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1/2</b><br>
-            • <b>氟化氧</b>（OF<sub>2</sub>）：因 F ＝ -1 ⇒ O ＝ <b style="color:var(--chalk-pink);">+2</b><br>
-            • <b>金屬氫化物</b>（NaH、CaH<sub>2</sub>）：H ＝ <b style="color:var(--chalk-cyan);">-1</b> <span style="white-space:nowrap;">（不是 +1！）</span>
+          <div class="reaction-box" style="padding:6px; margin-top:auto;">
+            <div class="nowrap-fit-line">• <b>過氧化物</b>（H<sub>2</sub>O<sub>2</sub>、Na<sub>2</sub>O<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1</b>（不是 -2！）</div>
+            <div class="nowrap-fit-line">• <b>超氧化物</b>（KO<sub>2</sub>）：O ＝ <b style="color:var(--chalk-yellow);">-1/2</b></div>
+            <div class="nowrap-fit-line">• <b>氟化氧</b>（OF<sub>2</sub>）：因 F ＝ -1 ⇒ O ＝ <b style="color:var(--chalk-pink);">+2</b></div>
+            <div class="nowrap-fit-line">• <b>金屬氫化物</b>（NaH、CaH<sub>2</sub>）：H ＝ <b style="color:var(--chalk-cyan);">-1</b>（不是 +1！）</div>
           </div>
         </div>
 
